@@ -1,3 +1,25 @@
+# Robotic — preservation fork
+
+English | [简体中文](README.zh-CN.md) | [Preservation and rights scope](FIRST_PARTY_SCOPE.md)
+
+A preservation fork, not an official release of the original author. Direct upstream: [geri4/robotic](https://github.com/geri4/robotic); original project: [LEXUGE/robotic](https://github.com/LEXUGE/robotic). Frozen main: [de5a80db](https://github.com/SheungYuPau/robotic/commit/de5a80dbbee068fcfc524dd39e0ab44c615cfe44). Auxiliary Gcore branch: [c7df0fb3](https://github.com/SheungYuPau/robotic/commit/c7df0fb30cbd67f90f6213736673219fb21ee4f5). The source data were last updated at 2026-12-20 12:01:20 UTC in this snapshot; it is historical, not a current or complete inventory.
+
+## Inspect and verify
+
+- Review the [data and sources](data/anthropic.json), [plaintext prefixes](data/ips.txt), [nftables output](anthropic.nft) and [Cloudflare exports](cloudflare/).
+- Run `python3 preservation/check.py` and `python3 data/update.py --check` (Python 3.10+) for offline checks. The default-branch CI is read-only, checks on push, PR and manual dispatch, and never refreshes data or deploys rules. The original scheduled auto-commit workflow is retained in history but replaced on main. Do not manually run the inherited workflow on the auxiliary branch.
+- With requisite rights, refresh only an isolated working copy and review timestamps, sources and address ranges before adopting a newer snapshot; do not automatically overwrite the preservation copy.
+
+The exports select known network addresses/ASNs, not authenticated identities. Shared or reassigned addresses may cause overblocking; other routes can evade an IP list. Host-input rules can affect reply traffic and are not forwarding rules; Cloudflare rules apply to the selected proxied zone/hostname. Only deploy in an environment you control, with independent management and rollback. No server, firewall or Cloudflare settings are modified by this fork.
+
+## Rights
+
+No upstream root LICENSE was present in the two frozen branches. Public forkability is not a right to relicense another author's material. Only our original preservation additions in [FIRST_PARTY_SCOPE.md](FIRST_PARTY_SCOPE.md) are offered under [MITNC-1.0 + SheungYuPau R1](preservation/LICENSE). No new grant applies to upstream files, the original README, or third-party sources. R1 is a license condition for scoped material, not technical access control.
+
+---
+
+<!-- Original upstream README begins (preserved verbatim). -->
+
 # Robotic
 
 Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.

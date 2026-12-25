@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "sources": {
+    "original": "https://github.com/LEXUGE/robotic",
+    "fork": "https://github.com/geri4/robotic"
+  },
+  "snapshots": {
+    "main": {
+      "commit": "de5a80dbbee068fcfc524dd39e0ab44c615cfe44",
+      "tree": {
+        ".github/workflows/update.yml": {
+          "mode": "100644",
+          "oid": "b00ecc7d0bebd6b1e12ee011bc96d2e8bf106343"
+        },
+        "README.md": {
+          "mode": "100644",
+          "oid": "28007ece282c01601d4f9808c67356e4c9a2a285"
+        },
+        "anthropic.nft": {
+          "mode": "100644",
+          "oid": "0fc40e0cf7040b95fa2234ac02a998e06f9b45a6"
+        },
+        "cloudflare/rule-inline.txt": {
+          "mode": "100644",
+          "oid": "9fc7ede6ccccd4c768c61675ac0fe7720b84cd29"
+        },
+        "cloudflare/rule.txt": {
+          "mode": "100644",
+          "oid": "94ae438278c39edebc8af0bc6e336a837c929129"
+        },
+        "cloudflare/sources.csv": {
+          "mode": "100644",
+          "oid": "cb2bf42fbe82c4a6f319c8c01564b67e143e43d7"
+        },
+        "data/anthropic.json": {
+          "mode": "100644",
+          "oid": "cddfa0d8a901e6856780d1d63ec6b43c09d00946"
+        },
+        "data/ips.txt": {
+          "mode": "100644",
+          "oid": "83267ad3f84f43c812b8475981550852e04a9658"
+        },
+        "data/update.py": {
+          "mode": "100644",
+          "oid": "9919f0c2e4fcddba7bf928af357f0483d53db72d"
+        }
+      }
+    },
+    "gcore-exports": {
+      "commit": "c7df0fb30cbd67f90f6213736673219fb21ee4f5",
+      "tree": {
+        ".github/workflows/update.yml": {
+          "mode": "100644",
+          "oid": "3b2f5f54e7abfe26c7d4a76c13c512b006d50284"
+        },
+        "README.md": {
+          "mode": "100644",
+          "oid": "b560a02ae959b7b74f308dd4936c9bb35f1e174c"
+        },
+        "anthropic.nft": {
+          "mode": "100644",
+          "oid": "0fc40e0cf7040b95fa2234ac02a998e06f9b45a6"
+        },
+        "cloudflare/rule-inline.txt": {
+          "mode": "100644",
+          "oid": "9fc7ede6ccccd4c768c61675ac0fe7720b84cd29"
+        },
+        "cloudflare/rule.txt": {
+          "mode": "100644",
+          "oid": "94ae438278c39edebc8af0bc6e336a837c929129"
+        },
+        "cloudflare/sources.csv": {
+          "mode": "100644",
+          "oid": "cb2bf42fbe82c4a6f319c8c01564b67e143e43d7"
+        },
+        "data/anthropic.json": {
+          "mode": "100644",
+          "oid": "cddfa0d8a901e6856780d1d63ec6b43c09d00946"
+        },
+        "data/ips.txt": {
+          "mode": "100644",
+          "oid": "83267ad3f84f43c812b8475981550852e04a9658"
+        },
+        "data/update.py": {
+          "mode": "100644",
+          "oid": "1d57322d3d14e9db4c6a44e979acb1ff0d20fe75"
+        },
+        "gcore/cdn-ip-acl.json": {
+          "mode": "100644",
+          "oid": "2714c93b32a4d4b809793dc6fe99f39ebca2d84a"
+        },
+        "gcore/waap-advanced-rule.json": {
+          "mode": "100644",
+          "oid": "191fdfb6c8effea9b8359b31f8b027ee283e9a7c"
+        },
+        "gcore/waap-custom-rules.json": {
+          "mode": "100644",
+          "oid": "878dac166562c7f8e655d879a13db632a28aee93"
+        }
+      }
+    }
+  },
+  "license_sha256": "4287bfd475887d70a27e62afd8b4d991f1742ce393e31de5898d90806a695dee",
+  "first_party_paths": [
+    "README.md",
+    "README.zh-CN.md",
+    "FIRST_PARTY_SCOPE.md",
+    "preservation/check.py",
+    "preservation/manifest.json",
+    ".github/workflows/update.yml"
+  ]
+}
